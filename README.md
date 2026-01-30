@@ -1,1 +1,0 @@
-# EcuadorLindovivd8r
